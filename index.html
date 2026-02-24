@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SciLearn</div>
+            <ul class="nav-menu">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="#courses">รายวิชา</a></li>
+                <li><a href="#about">เกี่ยวกับ</a></li>
+                <li><a href="#contact">ติดต่อ</a></li>
+            </ul>
+            <button class="login-btn">เข้าสู่ระบบ</button>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>เรียนรู้วิทยาศาสตร์<br>ที่บ้านของคุณ</h1>
+                <p>สำรวจโลกแห่งเคมี ฟิสิกส์ และวิทยาศาสตร์<br>ด้วยบทเรียนออนไลน์ที่ครบครัน</p>
+                <button class="cta-btn">เริ่มเรียนเลย</button>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <h3>เคมี</h3>
+                    <p>ตารางธาตุ<br>ปฏิกิริยาเคมี</p>
+                </div>
+                <div class="floating-card card-2">
+                    <h3>ฟิสิกส์</h3>
+                    <p>กลศาสตร์<br>คลื่นและแสง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Basics Section -->
+    <section class="basics-section">
+        <div class="container">
+            <h2>ค้นพบพื้นฐานวิทยาศาสตร์</h2>
+            <div class="basics-grid">
+                <div class="basic-card">
+                    <div class="icon">⚛️</div>
+                    <h3>เคมี</h3>
+                    <p>เรียนรู้เกี่ยวกับธาตุ สารประกอบ และปฏิกิริยาเคมีต่างๆ</p>
+                </div>
+                <div class="basic-card">
+                    <div class="icon">🔬</div>
+                    <h3>การทดลอง</h3>
+                    <p>ฝึกทำการทดลองผ่านแลปเสมือนจริง</p>
+                </div>
+                <div class="basic-card">
+                    <div class="icon">⚡</div>
+                    <h3>ฟิสิกส์</h3>
+                    <p>ทำความเข้าใจกฎธรรมชาติและพลังงาน</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section" id="courses">
+        <div class="container">
+            <h2>รายวิชา</h2>
+            <div class="course-filter">
+                <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+                <button class="filter-btn" data-filter="chemistry">เคมี</button>
+                <button class="filter-btn" data-filter="physics">ฟิสิกส์</button>
+            </div>
+            
+            <!-- Course Carousel -->
+            <div class="course-carousel">
+                <button class="carousel-btn prev">‹</button>
+                <div class="course-cards">
+                    <div class="course-card" data-category="chemistry">
+                        <div class="course-image chem-bg">
+                            <span class="course-tag">เคมี</span>
+                        </div>
+                        <div class="course-info">
+                            <h3>เคมีพื้นฐาน</h3>
+                            <p>เรียนรู้โครงสร้างอะตอม ตารางธาตุ และสมบัติของธาตุ</p>
+                            <div class="course-meta">
+                                <span>⏱️ 12 บทเรียน</span>
+                                <span>⭐ 4.8</span>
+                            </div>
+                            <button class="enroll-btn">ลงทะเบียน</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-category="chemistry">
+                        <div class="course-image chem-bg-2">
+                            <span class="course-tag">เคมี</span>
+                        </div>
+                        <div class="course-info">
+                            <h3>ปฏิกิริยาเคมี</h3>
+                            <p>ศึกษาปฏิกิริยาเคมีประเภทต่างๆ และการคำนวณทางเคมี</p>
+                            <div class="course-meta">
+                                <span>⏱️ 15 บทเรียน</span>
+                                <span>⭐ 4.9</span>
+                            </div>
+                            <button class="enroll-btn">ลงทะเบียน</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-category="physics">
+                        <div class="course-image phys-bg">
+                            <span class="course-tag">ฟิสิกส์</span>
+                        </div>
+                        <div class="course-info">
+                            <h3>กลศาสตร์</h3>
+                            <p>ทำความเข้าใจการเคลื่อนที่ แรง และพลังงาน</p>
+                            <div class="course-meta">
+                                <span>⏱️ 10 บทเรียน</span>
+                                <span>⭐ 4.7</span>
+                            </div>
+                            <button class="enroll-btn">ลงทะเบียน</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-category="physics">
+                        <div class="course-image phys-bg-2">
+                            <span class="course-tag">ฟิสิกส์</span>
+                        </div>
+                        <div class="course-info">
+                            <h3>คลื่นและแสง</h3>
+                            <p>ศึกษาคุณสมบัติของคลื่น แสง และเสียง</p>
+                            <div class="course-meta">
+                                <span>⏱️ 14 บทเรียน</span>
+                                <span>⭐ 4.6</span>
+                            </div>
+                            <button class="enroll-btn">ลงทะเบียน</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professions Section -->
+    <section class="professions-section">
+        <div class="container">
+            <h2>ค้นพบอาชีพแห่งอนาคต</h2>
+            <div class="professions-grid">
+                <div class="profession-card">
+                    <div class="profession-icon">🧪</div>
+                    <h3>นักเคมี</h3>
+                    <p>วิจัยและพัฒนาสารเคมีใหม่ๆ</p>
+                </div>
+                <div class="profession-card">
+                    <div class="profession-icon">🔭</div>
+                    <h3>นักฟิสิกส์</h3>
+                    <p>ศึกษากฎธรรมชาติของจักรวาล</p>
+                </div>
+                <div class="profession-card">
+                    <div class="profession-icon">💊</div>
+                    <h3>เภสัชกร</h3>
+                    <p>พัฒนาและจัดการยารักษาโรค</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+        <div class="container">
+            <h2>ความคิดเห็นจากผู้ใช้งาน</h2>
+            <div class="feedback-carousel">
+                <div class="feedback-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"แพลตฟอร์มที่ยอดเยี่ยม! เนื้อหาเข้าใจง่าย เหมาะสำหรับการเรียนรู้ด้วยตัวเอง"</p>
+                    <div class="reviewer">
+                        <strong>สมชาย ใจดี</strong>
+                        <span>นักเรียน ม.5</span>
+                    </div>
+                </div>
+                <div class="feedback-card">
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p>"บทเรียนมีคุณภาพมาก มีการทดลองเสมือนจริงด้วย ช่วยให้เข้าใจมากขึ้น"</p>
+                    <div class="reviewer">
+                        <strong>สมหญิง รักเรียน</strong>
+                        <span>นักศึกษาปี 1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SciLearn</h3>
+                    <p>แพลตฟอร์มการเรียนรู้วิทยาศาสตร์ออนไลน์</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ลิงก์ด่วน</h4>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#courses">รายวิชา</a></li>
+                        <li><a href="#about">เกี่ยวกับ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>ติดต่อเรา</h4>
+                    <p>Email: info@scilearn.com</p>
+                    <p>Tel: 02-XXX-XXXX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SciLearn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
